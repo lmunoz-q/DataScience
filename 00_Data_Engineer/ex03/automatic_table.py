@@ -1,6 +1,6 @@
 import glob, os, subprocess, shlex
 
-CSV_DIR = "../../subject/customer/"
+CSV_DIR = "../ex00/subject/customer/"
 DB_HOST = "localhost"
 DB_NAME = "piscineds"
 DB_USER = "lmunoz-q"

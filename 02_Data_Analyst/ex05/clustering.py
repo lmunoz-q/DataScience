@@ -65,5 +65,4 @@ print("- Cluster 0 : Nouveaux clients (faible nombre d'ordres, faible dépenses)
 print("- Cluster 1 : Clients inactifs (durée de vie courte, dépenses modérées)")
 print("- Cluster 2 : Clients fidèles (nombre d'ordres élevé, dépenses élevées)")
 print("- Cluster 3 : Clients VIP (panier moyen élevé, durée de vie longue)")
-print("- Cluster 4: : Clients VIP (panier moyen élevé, durée de vie longue)")
 

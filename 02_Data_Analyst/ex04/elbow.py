@@ -37,9 +37,3 @@ plt.xlabel('Number of Clusters')
 plt.ylabel('WCSS (Within-Cluster Sum of Squares)')
 plt.grid(True)
 plt.show()
-
-# Explication du choix
-print("Choix du nombre de clusters :")
-print("- Le 'coude' se situe généralement entre 3 et 5 clusters.")
-print("- Ici, on choisit 4 clusters pour équilibrer la granularité et la simplicité.")
-

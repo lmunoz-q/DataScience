@@ -36,7 +36,7 @@ print(ret.to_string(float_format="{:.2f}".format))
 fig1, ax1 = plt.subplots(figsize=(8, 5))
 ax1.boxplot(
     df["price"],
-    vert=False
+    orientation="horizontal"
 )
 ax1.set_title("Price distribution of purchased items")
 ax1.set_xlabel("price in A$")
@@ -51,7 +51,7 @@ fig2, ax2 = plt.subplots(figsize=(8, 5))
 
 ax2.boxplot(
     df_basket["avg_basket_price"],
-    vert=False
+    orientation="horizontal"
 )
 ax2.set_title("Average Basket Price per User")
 ax2.set_xlabel("Average basket price in A$")

@@ -1,0 +1,2 @@
+pgcli -h localhost -U lmunoz-q -d piscineds
+
